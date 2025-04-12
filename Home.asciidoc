@@ -19,10 +19,6 @@ Enter dates, names, gift type, gift name, and budget limits.
 The user views a summarized dashboard of upcoming occasions and saved gift ideas.
 - The dashboard provides a high-level overview of planned gifts and events.
 
-=== Set Gift Budget
-*Related Functional Requirement:* FR04  
-The user sets a spending limit for a specific occasion.
-
 
 === Process Data
 *Related Functional Requirements:* FR05, FR06, FR07, FR08  
