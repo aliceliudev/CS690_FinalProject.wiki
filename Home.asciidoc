@@ -1,0 +1,67 @@
+== Business Requirements
+This gift planner app helps users organize gift-giving by storing contacts, occasions, and gift ideas. The app should:
+
+- Allow users to collect and save friends' information (names, relationships, birthdays).
+- Record planned gifts with details such as type, name, and budget.
+- Store data persistently between sessions.
+- Provide a way to process, view, and edit saved data.
+- Remind users of upcoming gift occasions within a certain time frame (e.g., 1 month).
+
+
+== Use Cases
+
+=== Add Contact
+*Related Functional Requirement:* FR01  
+The user adds a new contact with their name, relationship, and birthday.
+- The system should automatically link a birthday occasion upon saving.
+
+=== Add Gift Idea
+*Related Functional Requirement:* FR02  
+The user records a gift idea associated with a contact and optionally with an occasion.
+- Gift ideas include title, description, optional price, and link.
+
+=== View Dashboard
+*Related Functional Requirement:* FR03  
+The user views a summarized dashboard of upcoming occasions and saved gift ideas.
+- The dashboard provides a high-level overview of planned gifts and events.
+
+=== Set Gift Budget
+*Related Functional Requirement:* FR04  
+The user sets a spending limit for a specific occasion.
+- The budget is linked to an occasion and displayed in the dashboard.
+
+=== Process Data
+*Related Functional Requirements:* FR05, FR06, FR07, FR08  
+The user manages saved entries by:
+- Listing all gift and occasion data
+- Editing entries
+- Deleting entries
+- Marking a gift as completed
+
+=== Reminder System
+*Related Functional Requirement:* FR09  
+The system reminds users of upcoming gift occasions within 30 days.
+- Triggered automatically on startup or on schedule.
+
+== Non-Functional Requirements
+
+[cols="1,4", options="header"]
+|===
+| ID | Description
+
+| NFR01
+| The app must support responsive design for mobile and desktop browsers.
+
+| NFR02
+| Data must be stored persistently across sessions using file or database storage.
+
+| NFR03
+| Reminder notifications must occur automatically without user intervention.
+
+| NFR04
+| The system should support up to 100+ contacts without performance degradation.
+
+| NFR05
+| User authentication is required before accessing personal gift data.
+
+|===
