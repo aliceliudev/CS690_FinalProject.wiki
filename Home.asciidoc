@@ -11,27 +11,32 @@ This gift planner app helps users organize gift-giving by storing contacts, occa
 == Use Cases
 
 === https://github.com/aliceliudev/CS690_FinalProject/issues/1[Collect Friend & Gift Information]
-*Related Functional Requirement:  
+* Related Functional Requirement:  
 Enter dates, names, gift type, gift name, and budget limits.
 
-=== View Dashboard
-*Related Functional Requirement:* FR03  
+=== https://github.com/aliceliudev/CS690_FinalProject/issues/8[View Dashboard ]
+* Related Functional Requirement:
 The user views a summarized dashboard of upcoming occasions and saved gift ideas.
-- The dashboard provides a high-level overview of planned gifts and events.
+The dashboard provides a high-level overview of planned gifts and events.
 
 
 === Process Data
-*Related Functional Requirements:* FR05, FR06, FR07, FR08  
+* Related Functional Requirements:
+** https://github.com/aliceliudev/CS690_FinalProject/issues/2[List All Data]
+** https://github.com/aliceliudev/CS690_FinalProject/issues/3[Edit Data]
+** https://github.com/aliceliudev/CS690_FinalProject/issues/4[Delete Data]
+** https://github.com/aliceliudev/CS690_FinalProject/issues/5[Mark Gift as Done] 
+
 The user manages saved entries by:
 - Listing all gift and occasion data
 - Editing entries
 - Deleting entries
 - Marking a gift as completed
 
-=== Reminder System
-*Related Functional Requirement:* FR09  
-The system reminds users of upcoming gift occasions within 30 days.
-- Triggered automatically on startup or on schedule.
+=== https://github.com/aliceliudev/CS690_FinalProject/issues/6[Upcoming Gift Reminder]
+* Related Functional Requirement: 
+** The system reminds users of upcoming gift occasions within 30 days.
+** Triggered automatically on startup or on schedule.
 
 == Non-Functional Requirements
 
@@ -39,17 +44,17 @@ The system reminds users of upcoming gift occasions within 30 days.
 |===
 | ID | Description
 
-| NFR01
+| https://github.com/aliceliudev/CS690_FinalProject/issues/7[User Authentication]
+| User authentication is required before accessing personal gift data.
+| https://github.com/aliceliudev/CS690_FinalProject/issues/11[Responsive Design]
 | The app must support responsive design for mobile and desktop users.
 
-| NFR02
+| https://github.com/aliceliudev/CS690_FinalProject/issues/9[Persistent Data Storage]
 | Data must be stored persistently across sessions using file or database storage.
 
-| NFR03
+| https://github.com/aliceliudev/CS690_FinalProject/issues/10[Automated Reminders]
 | Reminder notifications must occur automatically without user intervention.
 
 
-| NFR04
-| User authentication is required before accessing personal gift data.
 
 |===
