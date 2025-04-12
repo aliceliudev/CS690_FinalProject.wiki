@@ -10,8 +10,8 @@ This gift planner app helps users organize gift-giving by storing contacts, occa
 
 == Use Cases
 
-=== Collect Friend & Gift Info
-*Related Functional Requirement:* FR01  
+=== https://github.com/aliceliudev/CS690_FinalProject/issues/1[Collect Friend & Gift Information]
+*Related Functional Requirement:  
 Enter dates, names, gift type, gift name, and budget limits.
 
 === View Dashboard
