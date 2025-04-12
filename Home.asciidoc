@@ -50,7 +50,7 @@ The system reminds users of upcoming gift occasions within 30 days.
 | ID | Description
 
 | NFR01
-| The app must support responsive design for mobile and desktop browsers.
+| The app must support responsive design for mobile and desktop users.
 
 | NFR02
 | Data must be stored persistently across sessions using file or database storage.
@@ -58,10 +58,8 @@ The system reminds users of upcoming gift occasions within 30 days.
 | NFR03
 | Reminder notifications must occur automatically without user intervention.
 
-| NFR04
-| The system should support up to 100+ contacts without performance degradation.
 
-| NFR05
+| NFR04
 | User authentication is required before accessing personal gift data.
 
 |===
