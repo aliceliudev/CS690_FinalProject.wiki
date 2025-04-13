@@ -53,7 +53,7 @@ At the end of the day, Emma reflects on how much she loves giving thoughtful gif
 Enter dates, names, gift type, gift name, and budget limits.
 
 === https://github.com/aliceliudev/CS690_FinalProject/issues/8[View Dashboard ]
-* Related Functional Requirement:https://github.com/aliceliudev/CS690_FinalProject/issues/8[View Dashboard ]
+* Related Functional Requirement https://github.com/aliceliudev/CS690_FinalProject/issues/8[View Dashboard ]
 The user views a summarized dashboard of upcoming occasions and saved gift ideas.
 The dashboard provides a high-level overview of planned gifts and events.
 
