@@ -9,7 +9,7 @@ This gift planner app helps users organize gift-giving by storing contacts, occa
 
 == Scenario: A Day in the Life of Emma
 
-=== Morning
+Morning
 
 Emma scrolls through social media and notices it’s her friend Olivia’s birthday. “Oh no! I totally forgot,” she thinks. She scrambles to find a last-minute gift but wishes she had planned ahead.
 
@@ -21,19 +21,19 @@ At a coffee shop, Emma overhears a colleague mentioning how they keep a list of 
 
  
 
-=== Lunch
+Lunch
 
 During lunch, Emma sees an ad for a cool new gadget that would be perfect for her brother. She thinks, “His birthday isn’t for a few months, but I should remember this.” However, she knows she’ll probably forget by the time she needs to buy it.
 
  
 
-== Afternoon
+Afternoon
 
 Emma texts her friend James to confirm plans for a holiday gift exchange. “Wait, what did we set as the price limit?” she wonders. She scrolls through old messages, struggling to find the details.
 
  
 
-=== Evening
+Evening
 
 At the end of the day, Emma reflects on how much she loves giving thoughtful gifts but hates the stress of last-minute shopping. “If I had a way to track upcoming occasions and save gift ideas, I’d never be caught unprepared again,” she resolves.
 
