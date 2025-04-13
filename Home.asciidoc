@@ -76,23 +76,67 @@ The user manages saved entries by:
 ** The system reminds users of upcoming gift occasions within 30 days.
 ** Triggered automatically on startup or on schedule.
 
+
+
+
+
+== Functional Requirements
+
+[cols="1,4,1", options="header"]
+|===
+| ID | Description | Priority
+
+| link:https://github.com/aliceliudev/CS690_FinalProject/issues/1[FR01]
+| Add a new contact with name, birthday, and relationship info.
+| High
+
+| link:https://github.com/aliceliudev/CS690_FinalProject/issues/2[FR02]
+| List all saved contact, gift, and occasion data.
+| High
+
+| link:https://github.com/aliceliudev/CS690_FinalProject/issues/3[FR03]
+| Edit saved data by selecting item by ID/index.
+| Medium
+
+| link:https://github.com/aliceliudev/CS690_FinalProject/issues/4[FR04]
+| Delete selected contact, gift, or occasion data.
+| Medium
+
+| link:https://github.com/aliceliudev/CS690_FinalProject/issues/5[FR05]
+| Mark a gift idea as completed.
+| Low
+
+| link:https://github.com/aliceliudev/CS690_FinalProject/issues/6[FR06]
+| Show upcoming gift occasions within 30 days.
+| High
+
+| link:https://github.com/aliceliudev/CS690_FinalProject/issues/8[FR07]
+| Display dashboard with upcoming events and gifts.
+| High
+|===
+
+
+
 == Non-Functional Requirements
 
-[cols="1,4", options="header"]
+[cols="1,4,1", options="header"]
 |===
-| ID | Description
+| ID | Description | Priority
 
-| https://github.com/aliceliudev/CS690_FinalProject/issues/7[User Authentication]
+| link:https://github.com/aliceliudev/CS690_FinalProject/issues/7[NFR01]
 | User authentication is required before accessing personal gift data.
-| https://github.com/aliceliudev/CS690_FinalProject/issues/11[Responsive Design]
-| The app must support responsive design for mobile and desktop users.
+| Medium
 
-| https://github.com/aliceliudev/CS690_FinalProject/issues/9[Persistent Data Storage]
-| Data must be stored persistently across sessions using file or database storage.
+| link:https://github.com/aliceliudev/CS690_FinalProject/issues/9[NFR02]
+| Data must be stored persistently using file or database.
+| High
 
-| https://github.com/aliceliudev/CS690_FinalProject/issues/10[Automated Reminders]
-| Reminder notifications must occur automatically without user intervention.
+| link:https://github.com/aliceliudev/CS690_FinalProject/issues/10[NFR03]
+| Reminders must be automated and not require manual triggers.
+| High
 
-
-
+| link:https://github.com/aliceliudev/CS690_FinalProject/issues/11[NFR04]
+| The app must support responsive design for desktop and mobile.
+| Medium
 |===
+
