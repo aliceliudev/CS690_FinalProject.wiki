@@ -7,15 +7,53 @@ This gift planner app helps users organize gift-giving by storing contacts, occa
 - Provide a way to process, view, and edit saved data.
 - Remind users of upcoming gift occasions within a certain time frame (e.g., 1 month).
 
+== Scenario: A Day in the Life of Emma
+
+=== Morning
+
+Emma scrolls through social media and notices it’s her friend Olivia’s birthday. “Oh no! I totally forgot,” she thinks. She scrambles to find a last-minute gift but wishes she had planned ahead.
+
+ 
+
+=== Late Morning
+
+At a coffee shop, Emma overhears a colleague mentioning how they keep a list of gift ideas for friends and family throughout the year. “That’s such a good idea,” she thinks, recalling that her dad mentioned a book he wanted a few months ago—but she never wrote it down.
+
+ 
+
+=== Lunch
+
+During lunch, Emma sees an ad for a cool new gadget that would be perfect for her brother. She thinks, “His birthday isn’t for a few months, but I should remember this.” However, she knows she’ll probably forget by the time she needs to buy it.
+
+ 
+
+== Afternoon
+
+Emma texts her friend James to confirm plans for a holiday gift exchange. “Wait, what did we set as the price limit?” she wonders. She scrolls through old messages, struggling to find the details.
+
+ 
+
+=== Evening
+
+At the end of the day, Emma reflects on how much she loves giving thoughtful gifts but hates the stress of last-minute shopping. “If I had a way to track upcoming occasions and save gift ideas, I’d never be caught unprepared again,” she resolves.
+
+
+
+
+
+
+
+
+
 
 == Use Cases
 
 === https://github.com/aliceliudev/CS690_FinalProject/issues/1[Collect Friend & Gift Information]
-* Related Functional Requirement:  
+* Related Functional Requirement https://github.com/aliceliudev/CS690_FinalProject/issues/1[Collect Friend & Gift Information]:  
 Enter dates, names, gift type, gift name, and budget limits.
 
 === https://github.com/aliceliudev/CS690_FinalProject/issues/8[View Dashboard ]
-* Related Functional Requirement:
+* Related Functional Requirement:https://github.com/aliceliudev/CS690_FinalProject/issues/8[View Dashboard ]
 The user views a summarized dashboard of upcoming occasions and saved gift ideas.
 The dashboard provides a high-level overview of planned gifts and events.
 
@@ -34,7 +72,7 @@ The user manages saved entries by:
 - Marking a gift as completed
 
 === https://github.com/aliceliudev/CS690_FinalProject/issues/6[Upcoming Gift Reminder]
-* Related Functional Requirement: 
+* Related Functional Requirement: https://github.com/aliceliudev/CS690_FinalProject/issues/6[Upcoming Gift Reminder]
 ** The system reminds users of upcoming gift occasions within 30 days.
 ** Triggered automatically on startup or on schedule.
 
