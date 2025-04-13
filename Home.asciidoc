@@ -49,7 +49,7 @@ At the end of the day, Emma reflects on how much she loves giving thoughtful gif
 == Use Cases
 
 === https://github.com/aliceliudev/CS690_FinalProject/issues/1[Collect Friend & Gift Information]
-* Related Functional Requirement https://github.com/aliceliudev/CS690_FinalProject/issues/1[Collect Friend & Gift Information]:  
+* Related Functional Requirement https://github.com/aliceliudev/CS690_FinalProject/issues/1[Collect Friend & Gift Information]: 
 Enter dates, names, gift type, gift name, and budget limits.
 
 === https://github.com/aliceliudev/CS690_FinalProject/issues/8[View Dashboard ]
