@@ -135,5 +135,10 @@ The user manages saved entries by:
 | Reminders must be automated and not require manual triggers.
 | High
 
+|link:https://github.com/aliceliudev/CS690_FinalProject/issues/11[NFR04]
+|NFR04
+The app must support responsive design for desktop and mobile.
+|Medium
+
 |===
 
