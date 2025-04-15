@@ -4,4 +4,14 @@
 
 # View Dashboard
 
-![image](https://github.com/user-attachments/assets/2cb8ab48-f4f1-4c34-83bd-24a182b91d05)
+![image](https://github.com/user-attachments/assets/6d99ce0f-b4ff-4868-a780-846b1eeab65e)
+
+# Process Data
+
+![image](https://github.com/user-attachments/assets/2334d678-b413-4e60-8de2-b57e5b608598)
+
+# Gift Reminder
+![image](https://github.com/user-attachments/assets/585f02fd-0040-4cdd-aa25-f4f5a30a6d79)
+
+
+
