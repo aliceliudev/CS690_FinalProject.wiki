@@ -1,4 +1,4 @@
-* Main Menu
+# Main Menu
 [MAIN MENU]
 1. Dashboard
 2. Add Contact
@@ -7,7 +7,7 @@
 5. Set Budget
 0. Exit
 
-* Dashboard
+# Dashboard
 [DASHBOARD]
 --- Upcoming (Next 7 Days) ---
 • Dec 25: Alice's Birthday 
@@ -21,18 +21,21 @@ Total: $200 | Used: $50 | Left: $150
 Press: 
 [M]ain Menu [R]eminders [G]ifts
 
-* Add Contact
+# Add Contact
 [ADD CONTACT]
 Name: __
+
 Birthday (MM-DD): __
+
 Phone: __
+
 (Optional) Notes: __
 
 Actions: 
 [S]ave [C]lear [M]enu
 
 
-* Add Gift
+# Add Gift
 [ADD GIFT]
 For Contact: Alice (Dec 25)
 Gift Name: __
@@ -43,7 +46,7 @@ Actions:
 [S]ave [A]dd Another [M]enu
 
 
-* Set Reminder
+# Set Reminder
 [SET REMINDER]
 For: Alice's Birthday (Dec 25)
 Alert Before: 
@@ -52,9 +55,10 @@ Alert Before:
 Actions: 
 [✔] Confirm [M]enu
 
-* Set Budget
+# Set Budget
 [SET BUDGET]
 Monthly Max: $__
+
 Alert When:
 [X] Single gift > $100
 [ ] Total > 80% budget
