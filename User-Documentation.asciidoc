@@ -19,7 +19,7 @@ chmod +x gift-reminder
 ./gift-reminder
 
 # Windows
-gift-reminder.exe
+GiftReminder.exe
 ----
 
 == 2. Application Structure
@@ -30,8 +30,8 @@ folder gift-reminder {
   file "gift-reminder.exe" (Windows)
   file "gift-reminder" (Linux/macOS)
   folder data {
-    file contacts.txt
-    file gifts.txt
+    file contacts.csv
+    file gifts.csv
   }
   folder logs
 }
