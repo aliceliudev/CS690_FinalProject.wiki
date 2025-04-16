@@ -11,7 +11,7 @@
 ![image](https://github.com/user-attachments/assets/2334d678-b413-4e60-8de2-b57e5b608598)
 
 # Gift Reminder
-![image](https://github.com/user-attachments/assets/585f02fd-0040-4cdd-aa25-f4f5a30a6d79)
+![image](https://github.com/user-attachments/assets/d277be92-17b1-4046-9935-c41ffc329331)
 
 
 
