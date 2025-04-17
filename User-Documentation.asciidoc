@@ -174,11 +174,14 @@ This test confirms the application can launch and exit gracefully.
 === Running Tests
 
 To run all tests:
-----
+
 [source,bash]
-dotnet test GiftReminder.Tests/GiftReminder.Tests.csproj
-This builds both the application and the test project and executes all test cases.
 ----
+
+dotnet test GiftReminder.Tests/GiftReminder.Tests.csproj
+----
+This builds both the application and the test project and executes all test cases.
+
 ===  Notes
 
 8 test cases in total
