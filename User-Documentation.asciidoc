@@ -4,14 +4,14 @@
 :toclevels: 2
 :sectnums:
 
-== 1. Getting Started
+==  Getting Started
 
-=== 1.1 System Requirements
+===  System Requirements
 * Windows/macOS/Linux
 * Terminal/Command Prompt
 * 10MB disk space
 
-=== 1.2 Installation
+===  Installation
 [source,bash]
 ----
 # Linux/macOS
@@ -22,7 +22,7 @@ chmod +x gift-reminder
 GiftReminder.exe
 ----
 
-== 2. Application Structure
+==  Application Structure
 
 [plantuml]
 ----
@@ -37,14 +37,14 @@ folder gift-reminder {
 }
 ----
 
-=== 2.1 File Locations
-* `./data/contacts.txt` (Birthdays)
-* `./data/gifts.txt` (Gift records)
-* `./logs/errors.log` (Troubleshooting)
+===  File Locations
+* `./data/contacts.csv` (Contact and occasion data)
+* `./data/gifts.csv` (Gift records)
 
-== 3. Using the Application
 
-=== 3.1 Main Menu
+==  Using the Application
+
+===  Main Menu
 [source,text]
 ----
 1. Add Contact
@@ -54,7 +54,7 @@ folder gift-reminder {
 0. Exit
 ----
 
-=== 3.2 Adding a Contact
+===  Adding a Contact
 [source,bash]
 ----
 > 1
@@ -63,7 +63,7 @@ Enter birthday (MM-DD): 12-25
 ✅ Saved Alice (Dec 25)
 ----
 
-=== 3.3 Adding a Gift
+===  Adding a Gift
 [source,bash]
 ----
 > 2
@@ -73,25 +73,25 @@ Estimated price: 20
 ✅ Added gift for Alice
 ----
 
-== 4. Data Formats
+==  Data Formats
 
-=== 4.1 contacts.txt
+=== contacts.csv
 [source,text]
 ----
-# Format: Name|Birthday|Phone
-Alice|12-25|555-1234
-Bob|03-14|555-5678
+# Format: Name|Birthday|Phone|OccasionType|CustomOccasionName
+Alice|12-25|555-1234|Birthday|
+Bob|03-14|555-5678|Holiday|Thanksgiving
 ----
 
-=== 4.2 gifts.txt
+=== gifts.csv
 [source,text]
 ----
-# Format: Name|Gift|Price|Status
-Alice|Book|20|PLANNED
-Bob|Mug|15|BOUGHT
+# Format: ContactName|Description|Budget|Status
+Alice|Book|20|Planned
+Bob|Mug|15|Bought
 ----
 
-== 5. Troubleshooting
+==  Troubleshooting
 
 [cols="1,3"]
 |===
@@ -101,7 +101,7 @@ Bob|Mug|15|BOUGHT
 | Missing data folder | Create `./data/` manually
 |===
 
-== 6. FAQ
+==  FAQ
 
 .Why don't I get notifications?
 
@@ -116,7 +116,7 @@ Bob|Mug|15|BOUGHT
 .Can I edit data files directly?
 **  Yes, but close the app first to avoid corruption.
 
-== 7. Command Reference
+==  Command Reference
 
 [cols="2,3,2"]
 |===
@@ -126,12 +126,75 @@ Bob|Mug|15|BOUGHT
 | `--version` | Display version | `--version`
 |===
 
-== 8. Support
+== Testing
+
+The project includes automated unit tests using the `xUnit` testing framework. A total of *8 test cases* are implemented to ensure correctness across key components.
+
+===  Test Coverage
+
+Tests are grouped into the following areas:
+
+[cols="1,3", options="header"]
+|===
+| Component | Test Cases
+
+| Contact
+| Validates computed properties like `DaysUntilEvent` and `NextOccurrence`.
+
+| Gift
+| Verifies gift properties including name, description, budget, and status behavior.
+
+| DataService
+| Ensures saving and loading contacts and gifts works as expected using CSV files.
+
+| ReminderService
+| Filters upcoming reminders within a user-defined range (e.g., 30 days).
+
+| Program
+| Tests that `Main()` starts and exits without throwing errors and simulates menu input.
+|===
+
+=== Example Test Case
+
+```csharp
+[Fact]
+public void Program_Should_Not_Throw_On_Main()
+{
+    var input = new StringReader("0\n");
+    Console.SetIn(input);
+    var output = new StringWriter();
+    Console.SetOut(output);
+
+    var ex = Record.Exception(() => Program.Main(Array.Empty<string>()));
+    Assert.Null(ex);
+}
+```
+This test confirms the application can launch and exit gracefully.
+
+=== Running Tests
+
+To run all tests:
+----
+[source,bash]
+dotnet test GiftReminder.Tests/GiftReminder.Tests.csproj
+This builds both the application and the test project and executes all test cases.
+----
+===  Notes
+
+8 test cases in total
+
+Tests are stored in the GiftReminder.Tests folder
+
+Requires .NET SDK 9.0+
+
+Simulated console input/output allows testing of interactive behavior
+
+==  Support
 
 Contact support-giftreminder@gmail.com for:
 
-* Bug reports
-* Feature requests
-* Data recovery
+Bug reports
 
-:toc:
+Feature requests
+
+Data recovery
