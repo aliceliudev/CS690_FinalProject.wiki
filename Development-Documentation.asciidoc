@@ -1,8 +1,5 @@
 = Gift Reminder App - Developer Documentation
-:toc:
-:toclevels: 2
-:icons: font
-:sectnums:
+
 
 == Project Overview
 
