@@ -1,14 +1,11 @@
 = Gift Reminder App - Developer Documentation
 
 
-
-
-
 == Project Overview
 
 The Gift Reminder App is a terminal-based application for managing contacts, gift ideas, and occasion reminders. It is implemented in C# and designed to run as a cross-platform console application with persistent data storage.
 
-==  Tech Stack
+== Tech Stack
 
 [cols="1,3", options="header"]
 |===
@@ -25,7 +22,7 @@ The Gift Reminder App is a terminal-based application for managing contacts, gif
 
 | Git
 | Version control
-|==='
+|===
 
 
 
@@ -42,6 +39,7 @@ cd GiftReminder
 ===  Build for Development
 [source,bash]
 ----
+dotnet restore
 dotnet build
 ----
 
