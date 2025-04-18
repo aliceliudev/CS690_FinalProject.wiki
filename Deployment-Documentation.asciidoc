@@ -1,19 +1,19 @@
 = Deployment Guide - Gift Reminder App
 
 
-== 1. Prerequisites
+==  Prerequisites
 
-=== 1.1 Tools & Frameworks
+===  Tools & Frameworks
 * .NET SDK 9.0 or later
 * Git (for source code cloning)
 * Optional: Docker (for container deployment)
 
-=== 1.2 Platforms Supported
+===  Platforms Supported
 * Windows (.exe)
 * Linux/macOS (self-contained binary)
 * Source-based execution on all platforms
 
-== 2. Cloning the Repository
+== Cloning the Repository
 
 [source,bash]
 ----
@@ -21,23 +21,23 @@ git clone https://github.com/aliceliudev/CS690_FinalProject.git
 cd GiftReminder
 ----
 
-== 3. Build Instructions
+==  Build Instructions
 
-=== 3.1 Build for Development
+===  Build for Development
 [source,bash]
 ----
 dotnet build
 ----
 
-=== 3.2 Build and Run Tests
+===  Build and Run Tests
 [source,bash]
 ----
 dotnet test GiftReminder.Tests/GiftReminder.Tests.csproj
 ----
 
-== 4. Creating a Self-Contained Executable
+==  Creating a Self-Contained Executable
 
-=== 4.1 Windows (x64)
+===  Windows (x64)
 [source,bash]
 ----
 dotnet publish GiftReminder/GiftReminder.csproj \
@@ -45,7 +45,7 @@ dotnet publish GiftReminder/GiftReminder.csproj \
   -p:PublishSingleFile=true -o ./publish/win
 ----
 
-=== 4.2 Linux (x64)
+=== Linux (x64)
 [source,bash]
 ----
 dotnet publish GiftReminder/GiftReminder.csproj \
@@ -61,7 +61,7 @@ The published binaries is in the `https://github.com/aliceliudev/CS690_FinalProj
 * Windows: `gift-reminder.exe`
 
 
-== 5. Directory Structure
+== Directory Structure
 
 [plantuml]
 ----
@@ -81,10 +81,77 @@ folder GiftReminder.Tests {
 }
 ----
 
-== 6. Running the Application
+== Running the Application
+
+Once the app is built or downloaded as a self-contained executable, you can run it directly from the terminal (Linux/macOS) or command prompt (Windows).
+
+=== Run from Source (Development Mode)
+
+If you have the .NET SDK installed, you can run the app without publishing:
+
+[source,bash]
+----
+dotnet run --project GiftReminder/GiftReminder.csproj
+----
+
+This is useful for testing or development.
+
+===  Running the Published Executable
+
+==== Windows
+[source,powershell]
+----
+cd ./GiftReminder/bin/Release/net9.0/win-x64/publish
+.\gift-reminder.exe
+----
 
 
+
+
+
+=== Example User Flow
+
+. Launch the app using any of the above methods.
+. Choose option `1` to add a new contact.
+. Enter details (e.g., name, birthday in `MM-DD` format).
+. Choose option `2` to add a gift idea for the contact.
+. Choose option `3` to view upcoming reminders.
+. Choose option `0` to exit the app.
+
+=== Terminal Behavior
+
+* The app clears the screen between operations (uses `Console.Clear()`).
+* If you are testing in non-interactive terminals (like CI/CD pipelines), disable or mock screen clearing.
+* All saved data is stored under the `Data/` folder as `contacts.csv` and `gifts.csv`.
+
+=== Custom Reminder Window
+
+You can pass an argument to adjust how many days ahead the app should look for reminders.
+
+[source,bash]
 ----
-https://github.com/aliceliudev/CS690_FinalProject/blob/main/GiftReminder/bin/Release/net9.0/win-x64/publish/GiftReminder.exe
+gift-reminder --days=14
 ----
+
+> **Note:** This only applies if implemented with argument parsing in `Main()`.
+
+===  Resetting the App
+
+To clear all saved contacts and gifts:
+
+[source,bash]
+----
+rm -rf Data/contacts.csv
+rm -rf Data/gifts.csv
+----
+
+or on Windows:
+
+[source,powershell]
+----
+Remove-Item .\Data\contacts.csv
+Remove-Item .\Data\gifts.csv
+----
+
+This resets the app to a fresh state.
 
