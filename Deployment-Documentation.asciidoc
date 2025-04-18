@@ -17,7 +17,7 @@
 === Download the Deployment
 
 
-. Get the https://github.com/aliceliudev/CS690_FinalProject/releases/download/v1.0/GiftReminder-v1.0.zip[Latest Release]:
+. Get the https://github.com/aliceliudev/CS690_FinalProject/releases/download/v1.0/GiftReminder-v1.0.zip[Latest GitHub Release]:
 . Download the GiftReminder-v1.0.zip.
 . Unzip the binaries locally.
 
