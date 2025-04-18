@@ -58,7 +58,7 @@ dotnet publish GiftReminder/GiftReminder.csproj \
 === Download the Deployment
 The published binaries is in https://github.com/aliceliudev/CS690_FinalProject/releases/download/v1.0/GiftReminder-v1.0.zip:
 
-* Windows: `gift-reminder.exe`
+* For Windows: Run the `gift-reminder.exe`to use the app. 
 
 
 == Directory Structure
