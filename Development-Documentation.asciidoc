@@ -1,6 +1,9 @@
 = Gift Reminder App - Developer Documentation
 
 
+
+
+
 == Project Overview
 
 The Gift Reminder App is a terminal-based application for managing contacts, gift ideas, and occasion reminders. It is implemented in C# and designed to run as a cross-platform console application with persistent data storage.
@@ -22,7 +25,49 @@ The Gift Reminder App is a terminal-based application for managing contacts, gif
 
 | Git
 | Version control
-|===
+|==='
+
+
+
+== Cloning the Repository
+
+[source,bash]
+----
+git clone https://github.com/aliceliudev/CS690_FinalProject.git
+cd GiftReminder
+----
+
+==  Build Instructions
+
+===  Build for Development
+[source,bash]
+----
+dotnet build
+----
+
+===  Build and Run Tests
+[source,bash]
+----
+dotnet test GiftReminder.Tests/GiftReminder.Tests.csproj
+----
+
+==  Creating a Self-Contained Executable
+
+===  Windows (x64)
+[source,bash]
+----
+dotnet publish GiftReminder/GiftReminder.csproj \
+  -c Release -r win-x64 --self-contained true \
+  -p:PublishSingleFile=true -o ./publish/win
+----
+
+=== Linux (x64)
+[source,bash]
+----
+dotnet publish GiftReminder/GiftReminder.csproj \
+  -c Release -r linux-x64 --self-contained true \
+  -p:PublishSingleFile=true -o ./publish/linux
+----
 
 ==  Project Structure
 
