@@ -17,8 +17,8 @@
 
 [source,bash]
 ----
-git clone https://github.com/your-org/gift-reminder.git
-cd gift-reminder
+git clone https://github.com/aliceliudev/CS690_FinalProject.git
+cd GiftReminder
 ----
 
 == 3. Build Instructions
@@ -56,9 +56,10 @@ dotnet publish GiftReminder/GiftReminder.csproj \
 
 
 === Output
-The published binaries will be in the `./publish/{platform}` folders:
+The published binaries is in the `https://github.com/aliceliudev/CS690_FinalProject/blob/main/GiftReminder/bin/Release/net9.0/win-x64/publish/GiftReminder.exe` folders:
+
 * Windows: `gift-reminder.exe`
-* Linux/macOS: `gift-reminder`
+
 
 == 5. Directory Structure
 
@@ -82,16 +83,8 @@ folder GiftReminder.Tests {
 
 == 6. Running the Application
 
-=== 6.1 Linux/macOS
-[source,bash]
-----
-chmod +x gift-reminder
-./gift-reminder
-----
 
-=== 6.2 Windows
-[source,bash]
 ----
-gift-reminder.exe
+https://github.com/aliceliudev/CS690_FinalProject/blob/main/GiftReminder/bin/Release/net9.0/win-x64/publish/GiftReminder.exe
 ----
 
