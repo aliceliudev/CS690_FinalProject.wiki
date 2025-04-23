@@ -132,7 +132,7 @@ The project includes automated unit tests using the `xUnit` testing framework. A
 
 ===  Test Coverage
 
-Tests are grouped into the following areas:
+Tests are grouped into the following aspects:
 
 [cols="1,3", options="header"]
 |===
