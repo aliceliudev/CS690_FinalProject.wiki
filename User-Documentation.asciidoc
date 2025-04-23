@@ -132,25 +132,25 @@ The project includes automated unit tests using the `xUnit` testing framework. A
 
 ===  Test Coverage
 
-Tests are grouped into the following aspects:
+The test suite contains 8 test cases across multiple components:
 
 [cols="1,3", options="header"]
 |===
 | Component | Test Cases
 
-| Contact
+| `ContactTests.cs`
 | Validates computed properties like `DaysUntilEvent` and `NextOccurrence`.
 
-| Gift
+| `GiftTests.cs`
 | Verifies gift properties including name, description, budget, and status behavior.
 
-| DataService
-| Ensures saving and loading contacts and gifts works as expected using CSV files.
+| `DataServiceTests.cs`
+| Ensures saving and loading contacts and gifts work as expected using CSV files without data loss.
 
-| ReminderService
+| `ReminderServiceTests.cs`
 | Filters upcoming reminders within a user-defined range (e.g., 30 days).
 
-| Program
+| `ProgramTests.cs`
 | Tests that `Main()` starts and exits without throwing errors and simulates menu input.
 |===
 
@@ -184,13 +184,20 @@ This builds both the application and the test project and executes all test case
 
 ===  Notes
 
-8 test cases in total
+* There are 8 test cases in total.
 
-Tests are stored in the GiftReminder.Tests folder
+* Tests are stored in the GiftReminder.Tests folder
 
-Requires .NET SDK 9.0+
+* Requires .NET SDK 9.0+
 
-Simulated console input/output allows testing of interactive behavior
+* Simulated console input/output allows testing of interactive behavior.
+* Ensure all dependencies are restored with dotnet restore before running tests.
+
+== Future Improvements
+
+* Add integration tests for full application flows.
+
+* Automate testing in CI pipelines.
 
 ==  Support
 
